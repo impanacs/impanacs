@@ -1,6 +1,8 @@
 ## Hi there 👋
 # 💫 About Me:
-I am a pre final year Biotechnology student with a interest of Bioinformatics and Cybersecurity<br>
+Biotechnology Engineering Student | Aspiring Data Analyst
+Learning Python, Pandas, SQL & Machine Learning
+Open to Internship Opportunities
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=impanacs&theme=radical&hide_border=true&include_all_commits=true&count_private=false)<br/>
